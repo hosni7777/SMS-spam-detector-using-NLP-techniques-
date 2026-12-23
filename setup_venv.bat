@@ -41,7 +41,7 @@ echo [4/4] Downloading NLTK data ...
 echo.
 echo ============================================================
 echo  DONE. Next:
-echo   1. In VS Code, open Untitled.ipynb and pick the kernel ".venv"
+echo   1. In VS Code, open spam_classifier.ipynb and pick the kernel ".venv"
 echo   2. Run all cells, including the last joblib.dump cell
 echo   3. Start the app:  .venv\Scripts\python.exe -m streamlit run app.py
 echo ============================================================

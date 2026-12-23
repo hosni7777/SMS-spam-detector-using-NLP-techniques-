@@ -39,13 +39,13 @@ I also made a few decision boundary plots by reducing the features to two dimens
 ## Files
 
 ```
-Untitled.ipynb      the full analysis: data, preprocessing, models, comparison and plots
-app.py              the Streamlit web app
-spam_utils.py       text preprocessing shared by the notebook and the app
-spam_model.joblib   the trained vectorizer and Linear SVM
-spam.csv            the dataset
-requirements.txt    Python packages
-setup_venv.bat      one-step setup on Windows
+spam_classifier.ipynb  the full analysis: data, preprocessing, models, comparison and plots
+app.py                 the Streamlit web app
+spam_utils.py          text preprocessing shared by the notebook and the app
+spam_model.joblib      the trained vectorizer and Linear SVM
+spam.csv               the dataset
+requirements.txt       Python packages
+setup_venv.bat         one-step setup on Windows
 ```
 
 ## Running it
