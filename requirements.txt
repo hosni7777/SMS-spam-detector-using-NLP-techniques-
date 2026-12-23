@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+seaborn
+nltk
+scikit-learn==1.9.1
+gensim
+joblib
+streamlit
+ipykernel
